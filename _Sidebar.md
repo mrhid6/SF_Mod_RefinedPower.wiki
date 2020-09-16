@@ -13,7 +13,7 @@
     * [Reactors](Reactors)
         * [Micro Reactor](Micro-Reactor)
         * [Arc Reactor](Arc-Reactor)
-    * [Dyson Sphere](DysonSphere)
+    * [Dyson Sphere](Dyson-Sphere)
 * Modular Power
     * [Platforms](MP-Platforms)
     * [Heaters](MP-Heaters)
